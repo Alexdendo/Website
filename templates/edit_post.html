@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Bearbeite</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="center">
+  <form class="auth" method="post">
+    <h1>Bearbeite</h1>
+    <label>Titel:</label>
+    <input type="text" name="title" value="{{ post.title }}" required>
+    <br>
+    <label>Inhalt:</label>
+    <textarea rows="10" name="content" required>{{ post.content }}</textarea>
+    <br>
+    <button type="submit">Bearbeiten</button>
+  </form>
+</div>
+</body>
+</html>

@@ -1,0 +1,90 @@
+body {
+   font-family: 'Courier New', monospace;
+   background-color: #282c34;
+   color: #eee;
+   line-height: 1.6;
+}
+
+
+.blog {
+   margin: auto;
+   max-width: 800px;
+}
+
+
+h1 {
+   font-size: 50px;
+   font-weight: 300;
+   color: #ff7f50;
+   text-align: center;
+}
+
+
+.card {
+   padding: 20px;
+   margin-bottom: 30px;
+   background-color: #343a40;
+   text-align: center;
+}
+
+
+a {
+ text-decoration: none;
+ color: #ff7f50;
+}
+
+.auth {
+   background-color: #282c34;
+   padding: 30px;
+   border-radius: 10px;
+   box-shadow: 0 2px 5px #ff7f50;
+   margin: auto;
+   max-width: 500px;
+}
+input, textarea {
+   width: 100%;
+   padding: 10px;
+   border: 1px solid #ff7f50;
+   border-radius: 5px;
+   margin-bottom: 10px;
+   box-sizing: border-box;
+}
+
+button {
+   background-color: #FF7F50FF;
+   color: #fff;
+   padding: 10px 20px;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+}
+
+.buttons {
+   text-align: right;
+   margin-right: 50px;
+}
+
+.btn {
+   color: #FF7F50FF;
+   text-decoration: none;
+   margin-right: 15px;
+}
+
+.post {
+   margin: auto;
+   max-width: 800px;
+}
+
+.author {
+   color: #ff7f50;
+   text-align: right;
+   }
+
+.dellete {
+   background-color: #282c34;
+   padding: 30px;
+   margin: auto;
+   max-width: 200px;
+   display: flex;
+   justify-content: center;
+}

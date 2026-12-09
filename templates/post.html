@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ post.title }}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="post">
+        <h1>{{ post.title }}</h1>
+        <p>{{ post.content }}</p>
+    </div>
+    {% if current_user.is_authenticated and current_user.id == post.author_id %}
+    <form class="dellete" method="post"
+            action="{{ url_for('delete_post', post_id=post.id) }}">
+                <button type="submit" class="delete">Löschen</button>
+            </form>
+    <form class="dellete" method="get"
+            action="{{ url_for('edit_post', post_id=post.id) }}">
+        <button type="submit" class="edit">Bearbeiten</button>
+    </form>
+    {% endif %}
+    {% if current_user.is_authenticated %}
+<form class="dellete" method="get"
+      action="{{ url_for('comment_post', post_id=post.id) }}">
+    <button type="submit" class="comment">Kommentieren</button>
+</form>
+{% endif %}
+    <div class="blog">
+        {% for comment in comments %}
+        <div class="card">
+            <p>{{ comment.comment }}</p>
+            <p class="author">Von: {{ comment.author }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

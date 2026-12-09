@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Anmelden</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="center">
+        <h1>Anmelden</h1>
+        <form class="auth" method="post">
+            <label>Nutzername oder E-Mail</label>
+            <input name="usernameoremail" type="text" required>
+            <label>Passwort</label>
+            <input name="password" type="password" required>
+            <button type="submit">Anmelden</button>
+            {% if message %}
+            <p class="message">{{ message }}</p>
+            {% endif %}
+        </form>
+    </div>
+</body>
+</html>
